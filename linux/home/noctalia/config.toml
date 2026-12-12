@@ -1,7 +1,6 @@
 [shell]
 polkit_agent = true
 font_family = "Adwaita Sans"
-niri_overview_type_to_launch_enabled = true
 umbriel_overview_type_to_launch_enabled = true
 corner_radius_scale = 2.0
 

@@ -11,7 +11,7 @@ One branch covers every machine; OS differences live in separate config files.
 | --- | --- |
 | OS | [CachyOS](https://cachyos.org/) (Arch-based) |
 | Packages | pacman, yay |
-| Compositor | [niri](https://github.com/YaLTeR/niri) (scrollable-tiling Wayland) |
+| Compositor | [Umbriel](https://github.com/noctalia-dev/umbriel) (scrollable-tiling Wayland) |
 | Shell | [Noctalia](https://github.com/noctalia-dev/noctalia-shell), on greetd |
 
 **macOS**
@@ -34,7 +34,7 @@ mise bootstrap
 | Path | What it holds |
 | --- | --- |
 | `mise.toml` | Portable half: CLI tools, and the sources under `cli/` |
-| `mise.linux.toml` | CachyOS workstation: pacman/AUR packages, `/etc`, services, niri session |
+| `mise.linux.toml` | CachyOS workstation: pacman/AUR packages, `/etc`, services, Umbriel session |
 | `mise.macos.toml` | macOS workstation: brew/cask, login shell, mac-only configs |
 | `.miserc.toml` | Enables `auto_env`, which loads the two files above by platform |
 | `cli/` | Config sources wanted on any machine |

@@ -11,8 +11,6 @@
 "pacman:noto-fonts-cjk" = "latest"
 "pacman:alacritty" = "latest"
 "pacman:tmux" = "latest"
-"pacman:niri" = "latest"
-"pacman:xwayland-satellite" = "latest"
 "pacman:noctalia" = "latest"
 "pacman:noctalia-greeter" = "latest"
 "pacman:vivaldi" = "latest"
@@ -59,20 +57,6 @@ owner = "root"
 group = "root"
 mode = "0644"
 
-# Patch niri-session's deprecated import-environment call on every niri
-# (re)install, until https://github.com/niri-wm/niri/pull/3572 merges.
-[bootstrap.files."/usr/local/bin/patch-niri-session"]
-source = "linux/root/usr/local/bin/patch-niri-session"
-owner = "root"
-group = "root"
-mode = "0755"
-
-[bootstrap.files."/etc/pacman.d/hooks/niri-import-environment-patch.hook"]
-source = "linux/root/etc/pacman.d/hooks/niri-import-environment-patch.hook"
-owner = "root"
-group = "root"
-mode = "0644"
-
 [bootstrap.files."/etc/greetd/config.toml"]
 source = "linux/root/etc/greetd/config.toml"
 owner = "root"
@@ -88,7 +72,6 @@ mode = "0644"
 
 [dotfiles]
 "~/.config/mise/config.linux.toml" = "~/dotfiles/mise.linux.toml"
-"~/.config/niri/config.kdl" = "~/dotfiles/linux/home/niri/config.kdl"
 "~/.config/umbriel/config.toml" = "~/dotfiles/linux/home/umbriel/config.toml"
 "~/.config/noctalia/config.toml" = "~/dotfiles/linux/home/noctalia/config.toml"
 "~/.config/xremap/config.yaml" = "~/dotfiles/linux/home/xremap/config.yaml"
@@ -129,7 +112,6 @@ run = ["mise run groups", "mise run pam-keyring", "fc-cache -f"]
 [bootstrap.hooks.final]
 run = [
   "systemctl --user enable --now xremap.service",
-  "sudo /usr/local/bin/patch-niri-session",
   "sudo udevadm control --reload",
   "sudo udevadm trigger --subsystem-match=power_supply",
 ]
