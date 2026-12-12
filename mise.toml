@@ -3,6 +3,8 @@
 
 [settings]
 minimum_release_age = "1d"
+locked = true
+locked_scopes = ["global"]
 
 [tools]
 antigravity-cli = "latest"
