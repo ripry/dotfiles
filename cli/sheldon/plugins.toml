@@ -58,6 +58,11 @@ zsh-defer eval-script-with-cache \
   "$(which docker)"
 """
 
+[plugins.safe-chain]
+local = "~/.safe-chain/scripts"
+use = ["init-posix.sh"]
+apply = ["source"]
+
 [plugins.starship]
 inline = """
 eval-script-with-cache \

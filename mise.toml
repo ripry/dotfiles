@@ -5,6 +5,7 @@
 minimum_release_age = "1d"
 
 [tools]
+antigravity-cli = "latest"
 bat = "latest"
 bottom = "latest"
 delta = "latest"
@@ -13,6 +14,7 @@ eza = "latest"
 fd = "latest"
 fzf = "latest"
 gh = "latest"
+"github:AikidoSec/safe-chain" = "latest"
 "github:herdrdev/herdr" = "latest"
 jq = "latest"
 neovim = "latest"
