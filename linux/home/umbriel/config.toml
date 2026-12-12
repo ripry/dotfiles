@@ -33,7 +33,7 @@ tap = true
 natural_scroll = true
 
 [input.focus]
-follows_mouse = true
+follows_mouse = "sloppy"
 follows_mouse_max_scroll = 0.0
 
 [layout]
@@ -85,22 +85,22 @@ workspace_wallpaper = true
 "Mod+Shift+question" = "cheatsheet-toggle"
 "Mod+Shift+Escape" = { action = "shortcuts-inhibit-toggle", allow_when_inhibited = true, repeat = false }
 
-"Mod+Return" = { action = "spawn:alacritty", repeat = false }
+"Mod+Return" = { action = "spawn alacritty", repeat = false }
 "Mod+Q" = { action = "window-close", repeat = false }
 
-"Mod+Space" = "spawn:noctalia msg panel-toggle launcher"
-"Mod+S" = "spawn:noctalia msg panel-toggle control-center"
-"Mod+Comma" = "spawn:noctalia msg settings-toggle"
-"Alt+Tab" = "spawn:noctalia msg window-switcher"
+"Mod+Space" = "spawn noctalia msg panel-toggle launcher"
+"Mod+S" = "spawn noctalia msg panel-toggle control-center"
+"Mod+Comma" = "spawn noctalia msg settings-toggle"
+"Alt+Tab" = "spawn noctalia msg window-switcher"
 
-"XF86AudioRaiseVolume" = { action = "spawn:noctalia msg volume-up", allow_when_locked = true }
-"XF86AudioLowerVolume" = { action = "spawn:noctalia msg volume-down", allow_when_locked = true }
-"XF86AudioMute" = { action = "spawn:noctalia msg volume-mute", allow_when_locked = true }
-"XF86MonBrightnessUp" = { action = "spawn:noctalia msg brightness-up", allow_when_locked = true }
-"XF86MonBrightnessDown" = { action = "spawn:noctalia msg brightness-down", allow_when_locked = true }
+"XF86AudioRaiseVolume" = { action = "spawn noctalia msg volume-up", allow_when_locked = true }
+"XF86AudioLowerVolume" = { action = "spawn noctalia msg volume-down", allow_when_locked = true }
+"XF86AudioMute" = { action = "spawn noctalia msg volume-mute", allow_when_locked = true }
+"XF86MonBrightnessUp" = { action = "spawn noctalia msg brightness-up", allow_when_locked = true }
+"XF86MonBrightnessDown" = { action = "spawn noctalia msg brightness-down", allow_when_locked = true }
 
-"Print" = "spawn:noctalia msg screenshot-fullscreen"
-"Mod+Print" = "spawn:noctalia msg screenshot-region"
+"Print" = "spawn noctalia msg screenshot-fullscreen"
+"Mod+Print" = "spawn noctalia msg screenshot-region"
 
 "Mod+Left" = "window-focus-left"
 "Mod+Right" = "window-focus-right"
@@ -126,16 +126,16 @@ workspace_wallpaper = true
 "Mod+Shift+Page_Down" = "column-move-to-workspace-next"
 "Mod+Shift+Page_Up" = "column-move-to-workspace-previous"
 
-"Mod+1" = "workspace-switch:1"
-"Mod+2" = "workspace-switch:2"
-"Mod+3" = "workspace-switch:3"
-"Mod+4" = "workspace-switch:4"
-"Mod+5" = "workspace-switch:5"
-"Mod+Shift+1" = "column-move-to-workspace:1"
-"Mod+Shift+2" = "column-move-to-workspace:2"
-"Mod+Shift+3" = "column-move-to-workspace:3"
-"Mod+Shift+4" = "column-move-to-workspace:4"
-"Mod+Shift+5" = "column-move-to-workspace:5"
+"Mod+1" = "workspace-switch --index 1"
+"Mod+2" = "workspace-switch --index 2"
+"Mod+3" = "workspace-switch --index 3"
+"Mod+4" = "workspace-switch --index 4"
+"Mod+5" = "workspace-switch --index 5"
+"Mod+Shift+1" = "column-move-to-workspace --index 1"
+"Mod+Shift+2" = "column-move-to-workspace --index 2"
+"Mod+Shift+3" = "column-move-to-workspace --index 3"
+"Mod+Shift+4" = "column-move-to-workspace --index 4"
+"Mod+Shift+5" = "column-move-to-workspace --index 5"
 
 "Mod+O" = { action = "overview-toggle", repeat = false }
 
@@ -144,8 +144,8 @@ workspace_wallpaper = true
 "Mod+C" = "column-center"
 "Mod+V" = { action = "window-toggle-floating", repeat = false }
 "Mod+R" = "window-cycle-primary-extent"
-"Mod+Minus" = "window-modify-primary-extent:-0.1"
-"Mod+Equal" = "window-modify-primary-extent:0.1"
+"Mod+Minus" = "window-modify-primary-extent -0.1"
+"Mod+Equal" = "window-modify-primary-extent +0.1"
 "Mod+BracketLeft" = "window-consume-or-expel-left"
 "Mod+BracketRight" = "window-consume-or-expel-right"
 
