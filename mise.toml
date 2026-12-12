@@ -30,6 +30,7 @@ uv = "latest"
 "~/.zshenv" = "~/dotfiles/cli/zshenv"
 "~/.miserc.toml" = "~/dotfiles/.miserc.toml"
 "~/.config/mise/config.toml" = "~/dotfiles/mise.toml"
+"~/.config/mise/mise.lock" = "~/dotfiles/mise.lock"
 "~/.config/zsh" = { source = "~/dotfiles/cli/zsh", mode = "symlink-each" }
 "~/.config/sheldon/plugins.toml" = "~/dotfiles/cli/sheldon/plugins.toml"
 "~/.config/git" = { source = "~/dotfiles/cli/git", mode = "symlink-each" }
